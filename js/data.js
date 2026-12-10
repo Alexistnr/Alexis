@@ -25,7 +25,7 @@ const PORTFOLIO = {
     linkedin: "",
     github: "",
     cv: "assets/CV-Alexis-Tournaire.pdf",
-    photo: "assets/photo.png"
+    photo: "assets/photo.jpg"
   },
 
   /* ---------- Compétences du BTS SIO ----------
