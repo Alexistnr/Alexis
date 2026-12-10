@@ -115,7 +115,9 @@
       ["veille.html", "Veille", "Mon sujet, pourquoi je l'ai choisi, mes outils, ma méthode et ce que j'ai trouvé."]
     ];
     return `
-      <header class="intro page-head">
+      <header class="intro page-head${isEmpty(p.photo) ? "" : " has-photo"}">
+        ${isEmpty(p.photo) ? "" : `<img class="avatar" src="${esc(p.photo)}" alt="Photo de ${esc(p.nom)}" width="160" height="160">`}
+        <div class="intro-text">
         <h1>${isEmpty(p.nom) ? "Portfolio BTS SIO" : esc(p.nom)}</h1>
         <p class="meta">${meta || `BTS SIO option SISR · ${TODO}`}</p>
         <p class="lede">${isEmpty(p.presentation) ? TODO : esc(p.presentation)}</p>
@@ -123,6 +125,7 @@
           <a class="btn primary" href="competences.html">Voir mes compétences</a>
           ${isEmpty(p.cv) ? `<span class="btn ghost" aria-disabled="true">CV ${TODO}</span>` : `<a class="btn ghost" href="${esc(p.cv)}" target="_blank" rel="noopener">Télécharger mon CV</a>`}
         </p>
+        </div>
       </header>
 
       <section class="patch" aria-labelledby="patch-title">
@@ -299,18 +302,30 @@
   /* ---------- Veille ---------- */
   function pageVeille() {
     const v = D.veille;
-    onThisPage([["pourquoi", "Pourquoi ce sujet"], ["outils", "Outils"], ["methode", "Méthode"], ["trouve", "Ce que j'ai trouvé"], ["synthese-veille", "Synthèse"]]);
+    const items = (v.decouvertes || []).slice().sort((a, b) => String(a.iso).localeCompare(String(b.iso)));
+    onThisPage([["simple", "En une minute"], ["pourquoi", "Pourquoi ce sujet"], ["outils", "Outils"], ["methode", "Méthode"], ["frise", "Frise chronologique"], ["synthese-veille", "Synthèse"]]);
     return `
       ${pageHead("Veille technologique", `Sujet : <strong>${val(v.sujet)}</strong>`)}
+      ${isEmpty(v.simple) ? "" : sec("Le sujet en une minute", `<p class="simple">${esc(v.simple)}</p>`, "simple")}
       ${sec("Pourquoi ce sujet", Array.isArray(v.pourquoi) ? list(v.pourquoi) : para(v.pourquoi), "pourquoi")}
       ${sec("Outils", isEmpty(v.outils) ? `<p>${TODO}</p>` : `<dl class="kv">${v.outils.map((o) => `<dt>${val(o.nom)}</dt><dd>${val(o.usage)}</dd>`).join("")}</dl>`, "outils")}
       ${sec("Méthode", Array.isArray(v.methode) && !isEmpty(v.methode) ? `<ol class="steps">${v.methode.map((m) => `<li><strong>${esc(m.titre)}</strong><p>${esc(m.texte)}</p></li>`).join("")}</ol>` : para(v.methode), "methode")}
-      ${sec("Ce que j'ai trouvé", isEmpty(v.decouvertes) ? `<p>${TODO}</p>` : v.decouvertes.map((d) => `
-        <div class="entry">
-          <p class="k">${val(d.date)} · ${isEmpty(d.url) ? val(d.source) : link(d.url, d.source || d.url)}</p>
-          <h3>${val(d.titre)}</h3>
-          ${para(d.resume)}
-        </div>`).join(""), "trouve")}
+      ${sec("Frise chronologique des articles", isEmpty(items) ? `<p>${TODO}</p>` : `
+        <p>${plural(items.length, "article")} retenu${items.length > 1 ? "s" : ""} entre ${esc(items[0].date)} et ${esc(items[items.length - 1].date)}, du plus ancien au plus récent.</p>
+        <ol class="axis" aria-hidden="true" style="--n:${items.length}">${items.map((d, i) => `
+          <li><a class="axis-dot" href="#art-${i + 1}" title="${esc(d.titre)}" tabindex="-1">${i + 1}</a><span class="axis-date">${esc(String(d.date).replace(/^\d+\s+/, ""))}</span></li>`).join("")}
+        </ol>
+        <ol class="timeline">${items.map((d, i) => {
+          const y = String(d.iso).slice(0, 4);
+          const first = i === 0 || String(items[i - 1].iso).slice(0, 4) !== y;
+          return `${first ? `<li class="tl-year">${y}</li>` : ""}
+          <li class="tl-item" id="art-${i + 1}">
+            <span class="tl-num">${i + 1}</span>
+            <p class="k"><time datetime="${esc(d.iso)}">${val(d.date)}</time> · ${isEmpty(d.url) ? val(d.source) : link(d.url, d.source || d.url)}</p>
+            <h3>${val(d.titre)}</h3>
+            ${para(d.resume)}
+          </li>`;
+        }).join("")}</ol>`, "frise")}
       ${sec("Synthèse", para(v.synthese), "synthese-veille")}
       ${isEmpty(v.competences) ? "" : sec("Compétence mobilisée", tags(v.competences))}`;
   }

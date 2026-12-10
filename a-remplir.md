@@ -163,9 +163,9 @@ Date de rédaction de chaque tuto (sinon « À compléter » reste affiché) :
 Compétences : chaque tuto a une proposition (B1.1 ou B1.5). Le tuto Wireshark n'en a pas encore. Laquelle mettre ?
 > 
 
-## 6. Veille technologique ✅ (maquette)
-Sujet : Remplacer les mots de passe : MFA et passkeys en entreprise.
-Pourquoi, outils (Google Alertes, newsletters, IA, flux RSS, YouTube), méthode, 3 découvertes datées et sourcées, et synthèse : tout est rempli. Rien à remplir.
+## 6. Veille technologique ✅
+Sujet : La fin de Windows 10 : que faire des PC ?
+Résumé en une minute, pourquoi, outils, méthode, frise chronologique de 7 articles (juin 2025 à septembre 2026) et synthèse : tout est rempli. Rien à remplir.
 
 ---
 

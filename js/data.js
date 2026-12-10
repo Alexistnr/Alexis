@@ -24,7 +24,8 @@ const PORTFOLIO = {
     email: "alexistournaire4@gmail.com",
     linkedin: "",
     github: "",
-    cv: "assets/CV-Alexis-Tournaire.pdf"
+    cv: "assets/CV-Alexis-Tournaire.pdf",
+    photo: "assets/photo.png"
   },
 
   /* ---------- Compétences du BTS SIO ----------
@@ -91,7 +92,7 @@ const PORTFOLIO = {
         {
           code: "B1.6",
           titre: "Organiser son développement professionnel",
-          explication: "J'apprends surtout en manipulant : je monte le service, je casse, je recommence. Quand ça marche, j'écris un tuto, ce qui m'oblige à comprendre chaque commande au lieu de la recopier. Ce portfolio rassemble ces tutos.\nPour rester à jour, je fais une veille sur la MFA et les passkeys, qui vont changer la façon dont les entreprises protègent les comptes de leurs utilisateurs.",
+          explication: "J'apprends surtout en manipulant : je monte le service, je casse, je recommence. Quand ça marche, j'écris un tuto, ce qui m'oblige à comprendre chaque commande au lieu de la recopier. Ce portfolio rassemble ces tutos.\nPour rester à jour, je fais une veille sur la fin de Windows 10, qui oblige les entreprises à migrer leurs postes vers Windows 11.",
           sousCompetences: [
             "Mettre en place son environnement d'apprentissage personnel",
             "Mettre en œuvre des outils et stratégies de veille informationnelle",
@@ -1267,82 +1268,118 @@ const PORTFOLIO = {
 
   /* ---------- Veille technologique ---------- */
   veille: {
-    "sujet": "Remplacer les mots de passe : MFA et passkeys en entreprise",
+    "sujet": "La fin de Windows 10 : que faire des PC ?",
+    "simple": "Depuis le 14 octobre 2025, Microsoft ne corrige plus les failles de sécurité de Windows 10, sauf pour ceux qui s'inscrivent à un programme de mises à jour prolongées, l'ESU. Un PC sous Windows 10 marche toujours, mais il devient de plus en plus facile à pirater. Il faut donc passer à Windows 11, payer pour gagner du temps ou remplacer les PC trop vieux.",
     "pourquoi": [
-      "Le mot de passe reste le point faible le plus courant : oublié, réutilisé sur plusieurs sites ou volé par hameçonnage.",
-      "Le sujet évolue vite : Microsoft, Google et Apple proposent désormais les passkeys à leurs utilisateurs.",
-      "Il touche directement l'administrateur systèmes et réseaux : annuaire des comptes, politique de sécurité, accompagnement des utilisateurs."
+      "Le sujet est simple à comprendre : tout le monde a déjà utilisé Windows 10, chez soi, au lycée ou en entreprise.",
+      "Il touche directement un technicien SISR : inventaire du parc, vérification de la compatibilité, migration des postes et sécurité.",
+      "Il a beaucoup évolué en deux ans : annonces de Microsoft, mises à jour gratuites en Europe, prolongations et chiffres d'adoption."
     ],
     "outils": [
       {
         "nom": "Google Alertes",
-        "usage": "Un e-mail dès qu'un article parle de « passkey entreprise », « FIDO2 Active Directory » ou « MFA hameçonnage »."
-      },
-      {
-        "nom": "Newsletters",
-        "usage": "IT-Connect, la lettre de l'ANSSI (MesServicesCyber) et les alertes du CERT-FR, reçues chaque semaine par e-mail."
-      },
-      {
-        "nom": "Intelligence artificielle",
-        "usage": "ChatGPT ou Perplexity pour résumer un article long ou expliquer un terme technique. Je vérifie toujours ensuite dans la source d'origine."
+        "usage": "Un e-mail dès qu'un article parle de « fin de support Windows 10 », « ESU Windows 10 » ou « migration Windows 11 »."
       },
       {
         "nom": "Flux RSS (Feedly)",
-        "usage": "Les blogs de la FIDO Alliance, de LeMagIT et des éditeurs (Microsoft, Google) regroupés au même endroit."
+        "usage": "IT-Connect, Clubic, Le Monde Informatique, BleepingComputer et The Register regroupés au même endroit."
       },
       {
-        "nom": "YouTube",
-        "usage": "Des démonstrations de connexion par passkey et de configuration de la MFA, pour voir à quoi ça ressemble en pratique."
+        "nom": "Site officiel de Microsoft",
+        "usage": "La page « Tout savoir sur la fin de support de Windows 10 » et la documentation du cycle de vie, pour vérifier les dates."
+      },
+      {
+        "nom": "StatCounter",
+        "usage": "Les statistiques mensuelles d'utilisation de Windows 10 et Windows 11 dans le monde et en France."
+      },
+      {
+        "nom": "Intelligence artificielle",
+        "usage": "Pour résumer un article en anglais ou expliquer un terme. Je vérifie toujours ensuite dans la source d'origine."
       }
     ],
     "competences": [
       "B1.6"
     ],
     "preuves": {
-      "B1.6": "Mise en place d'outils et d'une méthode de veille sur la MFA et les passkeys, avec une synthèse."
+      "B1.6": "Mise en place d'outils et d'une méthode de veille sur la fin de Windows 10, avec une frise chronologique des articles sur deux ans et une synthèse."
     },
     "methode": [
       {
         "titre": "Collecter",
-        "texte": "Environ 15 minutes chaque jour pour lire mes alertes, mes newsletters et mes flux RSS. Les sources sont classées par fiabilité : officielles, presse spécialisée, blogs."
+        "texte": "Environ 15 minutes chaque jour pour lire mes alertes et mes flux RSS."
       },
       {
         "titre": "Trier",
-        "texte": "Je garde un article seulement s'il apporte un fait nouveau et vérifiable. Les doublons et les articles publicitaires partent tout de suite."
+        "texte": "Je garde un article seulement s'il apporte un fait nouveau : une date, un prix, un chiffre. Les doublons partent tout de suite."
       },
       {
         "titre": "Vérifier",
-        "texte": "Je remonte à la source d'origine : la norme, la documentation de l'éditeur ou le guide de l'ANSSI. Je ne garde jamais un résumé fait par une IA sans l'avoir vérifié."
+        "texte": "Je compare avec la page officielle de Microsoft. Quand deux articles se contredisent, je garde la source officielle."
       },
       {
         "titre": "Synthétiser",
-        "texte": "Une fiche de quelques lignes par article retenu, avec ce que ça change pour un administrateur. Une fois par mois, je mets à jour la synthèse de cette page."
+        "texte": "J'ajoute chaque article retenu à la frise chronologique avec un résumé de deux lignes, puis je mets à jour la synthèse."
       }
     ],
     "decouvertes": [
       {
-        "date": "Septembre 2026",
-        "titre": "L'ANSSI recommande la MFA et les facteurs de possession",
-        "source": "ANSSI : recommandations relatives à l'authentification multifacteur et aux mots de passe",
-        "url": "https://messervices.cyber.gouv.fr/guides/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-de-passe",
-        "resume": "Ce guide de l'ANSSI, publié en octobre 2021, conseille de privilégier l'authentification multifacteur, et en particulier un facteur de possession (une clé ou un appareil que l'on détient). Il recommande aussi d'adapter la robustesse d'un mot de passe à son contexte et d'utiliser un coffre-fort de mots de passe."
+        "iso": "2025-06-25",
+        "date": "25 juin 2025",
+        "titre": "Microsoft propose une année de mises à jour gratuites, sous conditions",
+        "source": "The Register",
+        "url": "https://www.theregister.com/2025/06/25/microsoft_free_esu_tier/",
+        "resume": "Pour les particuliers, l'ESU devient gratuit si l'on synchronise ses paramètres avec Windows Backup ou si l'on échange 1 000 points Microsoft Rewards. Sinon, il coûte 30 dollars. Pour les entreprises, c'est 61 dollars par poste."
       },
       {
-        "date": "Octobre 2026",
-        "titre": "FIDO2 rend l'hameçonnage classique inefficace",
-        "source": "W3C : Web Authentication",
-        "url": "https://www.w3.org/TR/webauthn-2/",
-        "resume": "Avec FIDO2 (WebAuthn du W3C et CTAP de la FIDO Alliance), la clé privée ne quitte jamais l'appareil et la signature est liée au nom du site. Une fausse page de connexion ne peut donc rien récupérer d'utile."
+        "iso": "2025-07-02",
+        "date": "2 juillet 2025",
+        "titre": "Windows 11 rattrape enfin Windows 10",
+        "source": "Clubic",
+        "url": "https://www.clubic.com/actualite-571083-ca-y-est-quatre-ans-apres-son-lancement-windows-11-rattrape-enfin-windows-10.html",
+        "resume": "Selon StatCounter, en juin 2025, Windows 11 équipe 47,98 % des PC Windows dans le monde, contre 48,76 % pour Windows 10. Quatre ans après sa sortie, Windows 11 est presque à égalité."
       },
       {
-        "date": "Novembre 2026",
-        "titre": "Les passkeys, des identifiants FIDO synchronisés",
-        "source": "FIDO Alliance : Passkeys",
-        "url": "https://fidoalliance.org/passkeys/",
-        "resume": "Une passkey est un identifiant FIDO que le système (Apple, Google, Microsoft) synchronise entre les appareils de l'utilisateur. C'est plus simple à adopter qu'une clé physique, mais l'entreprise dépend alors du compte cloud de l'utilisateur."
+        "iso": "2025-09-26",
+        "date": "26 septembre 2025",
+        "titre": "En Europe, les mises à jour de Windows 10 deviennent gratuites",
+        "source": "IT-Connect",
+        "url": "https://www.it-connect.fr/windows-10-esu-mises-a-jour-gratuites-europe/",
+        "resume": "Sous la pression des associations de consommateurs, Microsoft rend l'ESU gratuit pour les particuliers de l'Espace économique européen. Il suffit de se connecter avec un compte Microsoft, sans payer ni utiliser de points."
+      },
+      {
+        "iso": "2025-10-14",
+        "date": "14 octobre 2025",
+        "titre": "Fin officielle du support de Windows 10",
+        "source": "Microsoft : Tout savoir sur la fin de support de Windows 10",
+        "url": "https://news.microsoft.com/source/emea/features/fin-de-support-de-windows-10/?lang=fr",
+        "resume": "Après dix ans, Microsoft arrête les mises à jour de sécurité, les correctifs et l'assistance technique pour Windows 10. Seuls les PC inscrits à l'ESU continuent de recevoir les correctifs de sécurité."
+      },
+      {
+        "iso": "2026-03-02",
+        "date": "2 mars 2026",
+        "titre": "Windows 11 passe à 72,57 % des PC Windows",
+        "source": "Clubic",
+        "url": "https://www.clubic.com/actualite-602752-fin-de-support-de-windows-10-l-adoption-de-windows-11-s-emballe-et-passe-de-50-a-72-57-en-deux-mois.html",
+        "resume": "Après la fin du support, la migration s'accélère : Windows 11 passe d'environ 50 % en décembre 2025 à 72,57 % en février 2026. Windows 10 tombe à 26,45 %."
+      },
+      {
+        "iso": "2026-06-25",
+        "date": "25 juin 2026",
+        "titre": "Les mises à jour gratuites des particuliers prolongées jusqu'en 2027",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-quietly-extends-free-windows-10-esu-support-to-october-2027/",
+        "resume": "Sans annonce officielle, Microsoft prolonge d'un an l'ESU des particuliers : les PC inscrits restent couverts jusqu'au 12 octobre 2027. La page officielle de Microsoft est mise à jour le même jour."
+      },
+      {
+        "iso": "2026-09-07",
+        "date": "7 septembre 2026",
+        "titre": "Pour les entreprises, le prix de l'ESU double chaque année",
+        "source": "ITAIA",
+        "url": "https://www.itaia.fr/actualites/esu-windows-10-fin-annee-1/",
+        "resume": "L'année 1 de l'ESU entreprise se termine le 13 octobre 2026. Ensuite, le prix passe à 122 dollars par poste pour l'année 2, puis 244 dollars pour l'année 3 : 427 dollars par poste au total. Rester sous Windows 10 coûte donc de plus en plus cher."
       }
     ],
-    "synthese": "Pour une PME, la piste la plus réaliste est d'activer d'abord une MFA résistante à l'hameçonnage pour les comptes administrateurs, puis de l'étendre aux utilisateurs. Il me reste à voir comment l'intégrer à un Active Directory, comme celui de l'AP 3."
+    "synthese": "Pour une entreprise, garder Windows 10 n'est plus une solution : sans ESU, les postes ne reçoivent plus de correctifs de sécurité, et l'ESU coûte plus cher chaque année. Le plan le plus simple est de faire l'inventaire du parc (avec GLPI, comme dans l'AP 2), de vérifier quels PC sont compatibles avec Windows 11 (processeur récent et puce TPM 2.0), de migrer ceux qui le sont, et de payer l'ESU seulement pour les postes à remplacer plus tard."
   }
 
 };
