@@ -1268,6 +1268,7 @@ const PORTFOLIO = {
 
   /* ---------- Veille technologique ---------- */
   veille: {
+    "titre": "Veille technologique : cybersécurité et hameçonnage (phishing)",
     "sujet": "Cybersécurité : le hameçonnage (phishing), première menace en France",
     "simple": "Le hameçonnage, c'est un faux message (e-mail, SMS, WhatsApp) qui se fait passer pour une banque, un opérateur ou un proche, pour vous faire cliquer sur un lien et donner vos mots de passe ou votre carte bancaire. C'est l'attaque la plus simple et la plus répandue : en 2025, c'est la menace numéro 1 en France, avec 108 000 demandes d'aide sur Cybermalveillance.gouv.fr, 70 % de plus qu'en 2024. Pour s'en protéger : ne jamais cliquer dans la précipitation, vérifier l'expéditeur, activer la double authentification et ne jamais donner un code reçu par SMS.",
     "pourquoi": [

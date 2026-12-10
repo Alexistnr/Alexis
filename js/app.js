@@ -305,7 +305,7 @@
     const items = (v.decouvertes || []).slice().sort((a, b) => String(a.iso).localeCompare(String(b.iso)));
     onThisPage([["simple", "En une minute"], ["pourquoi", "Pourquoi ce sujet"], ["outils", "Outils"], ["methode", "Méthode"], ["frise", "Frise chronologique"], ["synthese-veille", "Synthèse"]]);
     return `
-      ${pageHead("Veille technologique", `Sujet : <strong>${val(v.sujet)}</strong>`)}
+      ${pageHead(isEmpty(v.titre) ? "Veille technologique" : esc(v.titre), `Sujet : <strong>${val(v.sujet)}</strong>`)}
       ${isEmpty(v.simple) ? "" : sec("Le sujet en une minute", `<p class="simple">${esc(v.simple)}</p>`, "simple")}
       ${sec("Pourquoi ce sujet", Array.isArray(v.pourquoi) ? list(v.pourquoi) : para(v.pourquoi), "pourquoi")}
       ${sec("Outils", isEmpty(v.outils) ? `<p>${TODO}</p>` : `<dl class="kv">${v.outils.map((o) => `<dt>${val(o.nom)}</dt><dd>${val(o.usage)}</dd>`).join("")}</dl>`, "outils")}
