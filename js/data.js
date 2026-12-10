@@ -92,7 +92,7 @@ const PORTFOLIO = {
         {
           code: "B1.6",
           titre: "Organiser son développement professionnel",
-          explication: "J'apprends surtout en manipulant : je monte le service, je casse, je recommence. Quand ça marche, j'écris un tuto, ce qui m'oblige à comprendre chaque commande au lieu de la recopier. Ce portfolio rassemble ces tutos.\nPour rester à jour, je fais une veille sur la fin de Windows 10, qui oblige les entreprises à migrer leurs postes vers Windows 11.",
+          explication: "J'apprends surtout en manipulant : je monte le service, je casse, je recommence. Quand ça marche, j'écris un tuto, ce qui m'oblige à comprendre chaque commande au lieu de la recopier. Ce portfolio rassemble ces tutos.\nPour rester à jour, je fais une veille en cybersécurité sur le hameçonnage (phishing), la première menace en France.",
           sousCompetences: [
             "Mettre en place son environnement d'apprentissage personnel",
             "Mettre en œuvre des outils et stratégies de veille informationnelle",
@@ -1268,40 +1268,36 @@ const PORTFOLIO = {
 
   /* ---------- Veille technologique ---------- */
   veille: {
-    "sujet": "La fin de Windows 10 : que faire des PC ?",
-    "simple": "Depuis le 14 octobre 2025, Microsoft ne corrige plus les failles de sécurité de Windows 10, sauf pour ceux qui s'inscrivent à un programme de mises à jour prolongées, l'ESU. Un PC sous Windows 10 marche toujours, mais il devient de plus en plus facile à pirater. Il faut donc passer à Windows 11, payer pour gagner du temps ou remplacer les PC trop vieux.",
+    "sujet": "Cybersécurité : le hameçonnage (phishing), première menace en France",
+    "simple": "Le hameçonnage, c'est un faux message (e-mail, SMS, WhatsApp) qui se fait passer pour une banque, un opérateur ou un proche, pour vous faire cliquer sur un lien et donner vos mots de passe ou votre carte bancaire. C'est l'attaque la plus simple et la plus répandue : en 2025, c'est la menace numéro 1 en France, avec 108 000 demandes d'aide sur Cybermalveillance.gouv.fr, 70 % de plus qu'en 2024. Pour s'en protéger : ne jamais cliquer dans la précipitation, vérifier l'expéditeur, activer la double authentification et ne jamais donner un code reçu par SMS.",
     "pourquoi": [
-      "Le sujet est simple à comprendre : tout le monde a déjà utilisé Windows 10, chez soi, au lycée ou en entreprise.",
-      "Il touche directement un technicien SISR : inventaire du parc, vérification de la compatibilité, migration des postes et sécurité.",
-      "Il a beaucoup évolué en deux ans : annonces de Microsoft, mises à jour gratuites en Europe, prolongations et chiffres d'adoption."
+      "Le sujet est simple à comprendre : tout le monde a déjà reçu un faux SMS de livraison ou un faux e-mail de sa banque.",
+      "C'est la première porte d'entrée des pirates dans une entreprise : un seul clic d'un salarié peut suffire.",
+      "Il touche directement un technicien SISR : filtrage des e-mails, double authentification, sensibilisation des utilisateurs et réaction en cas d'incident."
     ],
     "outils": [
       {
         "nom": "Google Alertes",
-        "usage": "Un e-mail dès qu'un article parle de « fin de support Windows 10 », « ESU Windows 10 » ou « migration Windows 11 »."
+        "usage": "Un e-mail dès qu'un article parle de « hameçonnage », « phishing » ou « fuite de données »."
+      },
+      {
+        "nom": "Cybermalveillance.gouv.fr",
+        "usage": "Le site officiel d'aide aux victimes : alertes sur les arnaques du moment, conseils et rapport annuel avec les chiffres."
       },
       {
         "nom": "Flux RSS (Feedly)",
-        "usage": "IT-Connect, Clubic, Le Monde Informatique, BleepingComputer et The Register regroupés au même endroit."
-      },
-      {
-        "nom": "Site officiel de Microsoft",
-        "usage": "La page « Tout savoir sur la fin de support de Windows 10 » et la documentation du cycle de vie, pour vérifier les dates."
-      },
-      {
-        "nom": "StatCounter",
-        "usage": "Les statistiques mensuelles d'utilisation de Windows 10 et Windows 11 dans le monde et en France."
+        "usage": "Les alertes du CERT-FR, IT-Connect, Le Monde Informatique et UnderNews regroupés au même endroit."
       },
       {
         "nom": "Intelligence artificielle",
-        "usage": "Pour résumer un article en anglais ou expliquer un terme. Je vérifie toujours ensuite dans la source d'origine."
+        "usage": "Pour résumer un rapport long ou expliquer un terme technique. Je vérifie toujours ensuite dans la source d'origine."
       }
     ],
     "competences": [
       "B1.6"
     ],
     "preuves": {
-      "B1.6": "Mise en place d'outils et d'une méthode de veille sur la fin de Windows 10, avec une frise chronologique des articles sur deux ans et une synthèse."
+      "B1.6": "Mise en place d'outils et d'une méthode de veille sur le hameçonnage, avec une frise chronologique des articles sur deux ans et une synthèse."
     },
     "methode": [
       {
@@ -1310,11 +1306,11 @@ const PORTFOLIO = {
       },
       {
         "titre": "Trier",
-        "texte": "Je garde un article seulement s'il apporte un fait nouveau : une date, un prix, un chiffre. Les doublons partent tout de suite."
+        "texte": "Je garde un article seulement s'il apporte un fait nouveau : un chiffre, une nouvelle arnaque, une fuite de données. Les doublons partent tout de suite."
       },
       {
         "titre": "Vérifier",
-        "texte": "Je compare avec la page officielle de Microsoft. Quand deux articles se contredisent, je garde la source officielle."
+        "texte": "Je privilégie les sources officielles (Cybermalveillance.gouv.fr, ANSSI). Pour un chiffre trouvé dans la presse, je remonte au rapport d'origine."
       },
       {
         "titre": "Synthétiser",
@@ -1323,63 +1319,63 @@ const PORTFOLIO = {
     ],
     "decouvertes": [
       {
-        "iso": "2025-06-25",
-        "date": "25 juin 2025",
-        "titre": "Microsoft propose une année de mises à jour gratuites, sous conditions",
-        "source": "The Register",
-        "url": "https://www.theregister.com/2025/06/25/microsoft_free_esu_tier/",
-        "resume": "Pour les particuliers, l'ESU devient gratuit si l'on synchronise ses paramètres avec Windows Backup ou si l'on échange 1 000 points Microsoft Rewards. Sinon, il coûte 30 dollars. Pour les entreprises, c'est 61 dollars par poste."
+        "iso": "2024-12-17",
+        "date": "17 décembre 2024",
+        "titre": "Lancement du 17Cyber pour aider les victimes",
+        "source": "Cybermalveillance.gouv.fr : communiqué de presse",
+        "url": "https://www.cybermalveillance.gouv.fr/medias/2024/12/20241216_CP17Cyber.pdf",
+        "resume": "Le ministère de l'Intérieur et Cybermalveillance.gouv.fr lancent le 17Cyber, l'équivalent numérique du 17. Ce service gratuit, ouvert 24 h/24, aide les particuliers, les entreprises et les collectivités victimes d'une arnaque ou d'une attaque en ligne."
       },
       {
-        "iso": "2025-07-02",
-        "date": "2 juillet 2025",
-        "titre": "Windows 11 rattrape enfin Windows 10",
-        "source": "Clubic",
-        "url": "https://www.clubic.com/actualite-571083-ca-y-est-quatre-ans-apres-son-lancement-windows-11-rattrape-enfin-windows-10.html",
-        "resume": "Selon StatCounter, en juin 2025, Windows 11 équipe 47,98 % des PC Windows dans le monde, contre 48,76 % pour Windows 10. Quatre ans après sa sortie, Windows 11 est presque à égalité."
+        "iso": "2025-03-27",
+        "date": "27 mars 2025",
+        "titre": "En 2024, le hameçonnage reste la menace principale",
+        "source": "Cybermalveillance.gouv.fr : rapport d'activité 2024",
+        "url": "https://www.cybermalveillance.gouv.fr/medias/2025/03/CP_RA_VF.pdf",
+        "resume": "Le rapport annuel classe le hameçonnage comme la menace la plus fréquente, tous publics confondus, avec 64 000 demandes d'assistance. Au total, la plateforme a reçu plus de 420 000 demandes d'aide en 2024."
       },
       {
-        "iso": "2025-09-26",
-        "date": "26 septembre 2025",
-        "titre": "En Europe, les mises à jour de Windows 10 deviennent gratuites",
-        "source": "IT-Connect",
-        "url": "https://www.it-connect.fr/windows-10-esu-mises-a-jour-gratuites-europe/",
-        "resume": "Sous la pression des associations de consommateurs, Microsoft rend l'ESU gratuit pour les particuliers de l'Espace économique européen. Il suffit de se connecter avec un compte Microsoft, sans payer ni utiliser de points."
+        "iso": "2025-08-07",
+        "date": "7 août 2025",
+        "titre": "Fuite de données chez Bouygues Telecom : 6,4 millions d'abonnés",
+        "source": "Tom's Guide",
+        "url": "https://www.tomsguide.fr/fuite-massive-de-donnees-chez-bouygues-telecom-64-millions-dabonnes-concernes/",
+        "resume": "Des pirates ont volé les noms, adresses, dates de naissance et IBAN de 6,4 millions de clients. Ces données servent ensuite à écrire de faux messages très crédibles, au nom de l'opérateur ou d'une banque : c'est le lien entre fuite de données et hameçonnage."
       },
       {
-        "iso": "2025-10-14",
-        "date": "14 octobre 2025",
-        "titre": "Fin officielle du support de Windows 10",
-        "source": "Microsoft : Tout savoir sur la fin de support de Windows 10",
-        "url": "https://news.microsoft.com/source/emea/features/fin-de-support-de-windows-10/?lang=fr",
-        "resume": "Après dix ans, Microsoft arrête les mises à jour de sécurité, les correctifs et l'assistance technique pour Windows 10. Seuls les PC inscrits à l'ESU continuent de recevoir les correctifs de sécurité."
+        "iso": "2026-03-27",
+        "date": "27 mars 2026",
+        "titre": "Le hameçonnage bondit de 70 % en 2025",
+        "source": "IT for Business",
+        "url": "https://www.itforbusiness.fr/cybermalveillance-gouv-fr-plus-de-504-000-demandes-dassistance-en-2025-101931",
+        "resume": "Selon le rapport 2025 de Cybermalveillance.gouv.fr, le hameçonnage reste la menace numéro 1 avec 108 000 demandes d'assistance, soit 70 % de plus qu'en 2024. Le piratage de comptes, souvent sa conséquence, devient la première menace pour les professionnels."
       },
       {
-        "iso": "2026-03-02",
-        "date": "2 mars 2026",
-        "titre": "Windows 11 passe à 72,57 % des PC Windows",
-        "source": "Clubic",
-        "url": "https://www.clubic.com/actualite-602752-fin-de-support-de-windows-10-l-adoption-de-windows-11-s-emballe-et-passe-de-50-a-72-57-en-deux-mois.html",
-        "resume": "Après la fin du support, la migration s'accélère : Windows 11 passe d'environ 50 % en décembre 2025 à 72,57 % en février 2026. Windows 10 tombe à 26,45 %."
+        "iso": "2026-10-27",
+        "date": "27 octobre 2026",
+        "titre": "Faux votes pour des concours sur WhatsApp",
+        "source": "Cybermalveillance.gouv.fr",
+        "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/vigilance-faux-vote-whatsapp",
+        "resume": "Un message qui semble venir d'un proche demande de voter pour un concours. Le lien mène à une fausse page qui réclame le numéro de téléphone et un code : le pirate ajoute alors son propre appareil au compte WhatsApp de la victime. Règle d'or : ne jamais donner un code, même à un proche."
       },
       {
-        "iso": "2026-06-25",
-        "date": "25 juin 2026",
-        "titre": "Les mises à jour gratuites des particuliers prolongées jusqu'en 2027",
-        "source": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-quietly-extends-free-windows-10-esu-support-to-october-2027/",
-        "resume": "Sans annonce officielle, Microsoft prolonge d'un an l'ESU des particuliers : les PC inscrits restent couverts jusqu'au 12 octobre 2027. La page officielle de Microsoft est mise à jour le même jour."
+        "iso": "2026-11-09",
+        "date": "9 novembre 2026",
+        "titre": "Black Friday : 7 conseils contre les cyber-arnaques",
+        "source": "Cybermalveillance.gouv.fr",
+        "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/7-conseils-pour-eviter-les-cyberescroqueries",
+        "resume": "Les périodes de promotions attirent les faux sites marchands, les faux transporteurs et le hameçonnage. Les conseils : se méfier des offres trop belles, ne pas se précipiter, vérifier le site du vendeur et utiliser un mot de passe unique et solide."
       },
       {
-        "iso": "2026-09-07",
-        "date": "7 septembre 2026",
-        "titre": "Pour les entreprises, le prix de l'ESU double chaque année",
-        "source": "ITAIA",
-        "url": "https://www.itaia.fr/actualites/esu-windows-10-fin-annee-1/",
-        "resume": "L'année 1 de l'ESU entreprise se termine le 13 octobre 2026. Ensuite, le prix passe à 122 dollars par poste pour l'année 2, puis 244 dollars pour l'année 3 : 427 dollars par poste au total. Rester sous Windows 10 coûte donc de plus en plus cher."
+        "iso": "2026-11-12",
+        "date": "12 novembre 2026",
+        "titre": "Le hameçonnage progresse trois fois plus vite en Europe",
+        "source": "UnderNews (étude Proofpoint)",
+        "url": "https://www.undernews.fr/reseau-securite/phishing-hoax/les-menaces-par-hameconnage-progressent-trois-fois-plus-vite-en-europe-que-dans-le-reste-du-monde.html",
+        "resume": "En un an, les tentatives de hameçonnage détectées en Europe ont été multipliées par 4,5, contre 1,5 dans le monde. Les Européens cliquent aussi davantage : 8,3 clics pour 100 messages piégés reçus, contre 2 dans le monde."
       }
     ],
-    "synthese": "Pour une entreprise, garder Windows 10 n'est plus une solution : sans ESU, les postes ne reçoivent plus de correctifs de sécurité, et l'ESU coûte plus cher chaque année. Le plan le plus simple est de faire l'inventaire du parc (avec GLPI, comme dans l'AP 2), de vérifier quels PC sont compatibles avec Windows 11 (processeur récent et puce TPM 2.0), de migrer ceux qui le sont, et de payer l'ESU seulement pour les postes à remplacer plus tard."
+    "synthese": "En deux ans, le hameçonnage n'a pas cessé d'augmenter et reste la première cybermenace en France. Les fuites de données, comme celle de Bouygues Telecom, le rendent plus crédible, et les arnaques changent de forme (SMS, WhatsApp, faux sites). Pour une entreprise, la protection repose sur trois choses simples : la technique (filtrage des e-mails et double authentification), la sensibilisation des utilisateurs (apprendre à reconnaître un faux message), et un réflexe en cas de problème (prévenir le service informatique et utiliser le 17Cyber)."
   }
 
 };

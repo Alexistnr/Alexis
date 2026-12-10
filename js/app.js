@@ -116,7 +116,7 @@
     ];
     return `
       <header class="intro page-head${isEmpty(p.photo) ? "" : " has-photo"}">
-        ${isEmpty(p.photo) ? "" : `<img class="avatar" src="${esc(p.photo)}" alt="Photo de ${esc(p.nom)}" width="160" height="160">`}
+        ${isEmpty(p.photo) ? "" : `<img class="avatar" src="${esc(p.photo)}" alt="Photo de ${esc(p.nom)}" width="200" height="299">`}
         <div class="intro-text">
         <h1>${isEmpty(p.nom) ? "Portfolio BTS SIO" : esc(p.nom)}</h1>
         <p class="meta">${meta || `BTS SIO option SISR · ${TODO}`}</p>
