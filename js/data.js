@@ -271,11 +271,7 @@ const PORTFOLIO = {
           "label": "Tuto : installer l'agent GLPI",
           "url": "tuto.html?id=agent-glpi"
         }
-      ],
-      "schema": {
-        "alt": "Schéma du réseau : le routeur OPNsense, relié à un switch virtuel qui dessert deux clients, le serveur GLPI et le serveur WordPress dans un réseau privé",
-        "texte": "     [ Routeur OPNsense ]\n               |\n       [ Switch virtuel ]    réseau privé\n               |\n   +--------+--------+-------------+\n   |        |        |             |\n[Client] [Client] [GLPI]     [WordPress]"
-      }
+      ]
     },
     {
       "id": "ap3",
