@@ -173,9 +173,9 @@
           return `<section class="sec comp" id="${anchor(c.code)}">
             <p class="comp-code"><span class="tag ${b.id}">${esc(c.code)}</span></p>
             <h2>${esc(c.titre)}</h2>
-            <h3>Avec mes mots</h3>${para(c.explication)}
+            ${para(c.explication)}
             ${isEmpty(c.sousCompetences) ? "" : `<details class="ref"><summary>Ce que le référentiel attend (${plural(c.sousCompetences.length, "critère")})</summary>${list(c.sousCompetences)}</details>`}
-            <h3>Où je l'ai mise en œuvre</h3>
+            <h3>Mis en œuvre</h3>
             ${ev.length === 0 ? `<p class="empty">Aucune réalisation, mission de stage ou tuto n'est encore reliée à cette compétence.</p>`
               : `<p class="ev-count">${plural(ev.length, "preuve")} : ${["AP", "Stage", "Tuto", "Veille"].map((t) => [t, ev.filter((e) => e.type === t).length]).filter(([, n]) => n).map(([t, n]) => `${n} ${t === "AP" ? "AP" : t.toLowerCase() + (n > 1 ? "s" : "")}`).join(", ")}</p>
                 <ul class="evidence">${ev.map((e) => `<li><span class="kind ${e.type.toLowerCase()}">${esc(e.type)}</span><span class="ev-body"><a href="${e.href}">${esc(e.label)}</a>${isEmpty(e.sub) ? "" : `<span class="sub">${esc(e.sub)}</span>`}${!isEmpty(e.why) ? `<span class="did">${esc(e.why)}</span>` : isEmpty(e.did) ? "" : `<span class="did">${e.did.slice(0, 2).map(esc).join(" · ")}${e.did.length > 2 ? " …" : ""}</span>`}</span></li>`).join("")}</ul>`}

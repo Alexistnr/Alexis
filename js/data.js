@@ -23,7 +23,7 @@ const PORTFOLIO = {
     projetPro: "Après mon BTS, je souhaite poursuivre mes études dans l'informatique, sans avoir encore choisi la formation exacte. Je regarde plusieurs pistes, comme une licence professionnelle ou un bachelor en systèmes et réseaux, éventuellement en alternance. Mes stages et mes projets de 2e année m'aideront à choisir la spécialité qui me plaît le plus.",           // Votre projet professionnel après le BTS
     email: "alexistournaire4@gmail.com",
     linkedin: "",
-    github: "",
+    github: "https://github.com/Alexistnr",
     cv: "assets/CV-Alexis-Tournaire.pdf",
     photo: "assets/photo.jpg"
   },

@@ -29,7 +29,7 @@ Codes des compétences du Bloc 1, à utiliser partout où on te demande « Comp�
 - Établissement et ville : Lycée de la CCI, Nîmes ✅
 - E-mail : alexistournaire4@gmail.com ✅
 - LinkedIn (lien) :
-- GitHub (lien) :
+- GitHub (lien) : https://github.com/Alexistnr ✅
 - CV, nom du fichier PDF dans `assets/` : CV-Alexis-Tournaire.pdf ✅ (attention : il contient ton adresse, ton téléphone et ta date de naissance, visibles par tous si le site est en ligne)
 
 **Présentation** (3 à 5 lignes : qui tu es, ce qui t'intéresse, tes qualités) : ✅ rédigée à partir du CV, à relire
