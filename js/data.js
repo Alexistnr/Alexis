@@ -1320,14 +1320,6 @@ const PORTFOLIO = {
     ],
     "decouvertes": [
       {
-        "iso": "2024-12-17",
-        "date": "17 décembre 2024",
-        "titre": "Lancement du 17Cyber pour aider les victimes",
-        "source": "Cybermalveillance.gouv.fr : communiqué de presse",
-        "url": "https://www.cybermalveillance.gouv.fr/medias/2024/12/20241216_CP17Cyber.pdf",
-        "resume": "Le ministère de l'Intérieur et Cybermalveillance.gouv.fr lancent le 17Cyber, l'équivalent numérique du 17. Ce service gratuit, ouvert 24 h/24, aide les particuliers, les entreprises et les collectivités victimes d'une arnaque ou d'une attaque en ligne."
-      },
-      {
         "iso": "2025-03-27",
         "date": "27 mars 2025",
         "titre": "En 2024, le hameçonnage reste la menace principale",

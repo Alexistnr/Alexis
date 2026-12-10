@@ -165,7 +165,7 @@ Compétences : chaque tuto a une proposition (B1.1 ou B1.5). Le tuto Wireshark n
 
 ## 6. Veille technologique ✅
 Sujet : Cybersécurité : le hameçonnage (phishing), première menace en France.
-Résumé en une minute, pourquoi, outils, méthode, frise chronologique de 7 articles (décembre 2024 à novembre 2026) et synthèse : tout est rempli. Rien à remplir.
+Résumé en une minute, pourquoi, outils, méthode, frise chronologique de 6 articles (mars 2025 à novembre 2026) et synthèse : tout est rempli. Rien à remplir.
 
 ---
 
